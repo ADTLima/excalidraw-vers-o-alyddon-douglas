@@ -1,0 +1,64 @@
+.excalidraw {
+  // Sidebar de Projetos e Menus da Esquerda (Devem ter recuo de 54px)
+  .sidebar.project-sidebar,
+  .excalidraw-sidebar--left,
+  .dropdown-menu-container,
+  .Island.App-menu__left {
+    left: 54px !important;
+    top: 10px !important;
+    max-height: calc(100% - 20px) !important;
+    border-radius: 12px !important;
+    z-index: 10002 !important;
+  }
+
+  // Sidebar da Biblioteca (Deve continuar na DIREITA)
+  .sidebar:not(.project-sidebar):not(.excalidraw-sidebar--left):not(.sidebar-left),
+  .excalidraw-sidebar--right {
+    right: 12px !important;
+    left: auto !important;
+    top: 10px !important;
+    height: calc(100% - 20px) !important;
+    border-radius: 12px !important;
+    z-index: 10002 !important;
+  }
+
+  // Ajuste específico de altura para Sidebars reais
+  .sidebar, .excalidraw-sidebar, .sidebar-container {
+    height: calc(100% - 20px) !important;
+  }
+
+  .app-sidebar-promo-container {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    flex: 1 1 auto;
+  }
+
+  .app-sidebar-promo-image {
+    margin: 1rem 0;
+
+    height: 16.25rem;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-image: radial-gradient(
+        circle,
+        transparent 60%,
+        var(--sidebar-bg-color) 100%
+      ),
+      var(--image-source);
+
+    display: flex;
+  }
+
+  .app-sidebar-promo-text {
+    padding: 0 2rem;
+  }
+
+  .link-button {
+    margin: 0 auto;
+  }
+}

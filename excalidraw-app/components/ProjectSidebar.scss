@@ -1,0 +1,48 @@
+.excalidraw {
+  .sidebar.project-sidebar {
+    left: 54px !important;
+    top: 10px !important;
+    height: calc(100% - 20px) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--sidebar-border-color) !important;
+    background: var(--sidebar-bg-color) !important;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 100;
+    transition: all 0.3s ease;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(var(--color-primary-rgb), 0.02);
+      pointer-events: none;
+    }
+
+    &.sidebar--docked {
+      // Avoid making it huge when "docked"
+      width: 320px !important;
+      position: absolute !important;
+    }
+
+    .sidebar__header {
+      padding: 16px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+      border-bottom: 1px solid var(--sidebar-border-color);
+      background: rgba(0,0,0,0.03);
+    }
+  }
+
+  // Ensure these don't shift elements when floating
+  &.sidebar-left-docked {
+    .App-menu_top, .App-menu_bottom {
+        left: 20px !important;
+    }
+  }
+}
